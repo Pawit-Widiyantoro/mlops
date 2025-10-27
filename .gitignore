@@ -1,0 +1,12 @@
+mlruns/
+.zen/
+mlartifacts/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs & temp files
+logs/
+*.log
+tmp/
